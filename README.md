@@ -79,12 +79,6 @@ Questlog uses a REST API to store and manage game data.
 
 [(https://games-vert-three.vercel.app/)]
 
-## Grading Goal
 
-**VG**
-
-My goal is to achieve VG by implementing the required functionality and focusing on code structure, reusable components, TypeScript, error handling, and a responsive user experience.
-
----
 
 
